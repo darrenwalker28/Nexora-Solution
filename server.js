@@ -36,7 +36,7 @@ app.use(requestLogger);
 
 function managementAnnouncement(req, res, next) {
   res.locals.announcement =
-    "Employee enthusiasm has increased by 300% according to our enthusiasm dashboard.";
+    "Through strategically optimized digital accessibility, Nexora has successfully reduced the physical proximity requirements of global innovation.";
 
   next();
 }
